@@ -1,0 +1,9 @@
+build*/
+results/
+*.csv
+rss_*.txt
+*.log
+*.o
+.vscode/
+.idea/
+.DS_Store

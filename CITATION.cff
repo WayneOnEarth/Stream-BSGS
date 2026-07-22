@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Stream-BSGS: Memory-Efficient Tree-BSGS for FHE Polynomial Evaluation (artifact)"
+version: 1.0.0
+date-released: "2026-07-22"
+license: BSD-2-Clause
+authors:
+  - family-names: Wang
+    given-names: Zhongqi
+    orcid: "https://orcid.org/0009-0001-3459-5925"
+  - family-names: Narisada
+    given-names: Shintaro
+    orcid: "https://orcid.org/0000-0002-9399-9778"
+  - family-names: Nishide
+    given-names: Takashi
+    orcid: "https://orcid.org/0000-0001-6518-8989"
+preferred-citation:
+  type: conference-paper
+  title: "Stream-BSGS: Memory-Efficient Tree-BSGS with Optimized Relinearization Scheduling for FHE Polynomial Evaluation"
+  authors:
+    - family-names: Wang
+      given-names: Zhongqi
+    - family-names: Narisada
+      given-names: Shintaro
+    - family-names: Nishide
+      given-names: Takashi
+  collection-title: "Selected Areas in Cryptography (SAC 2026)"
+  year: 2026
